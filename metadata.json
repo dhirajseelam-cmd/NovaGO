@@ -1,0 +1,5 @@
+{
+  "name": "NovaGO",
+  "description": "A simulated web browser experience powered by the Gemini API. Browse the web, or use the built-in LLM Hub to chat with agents like Gemini, ChatGPT, and more.",
+  "requestFramePermissions": []
+}
